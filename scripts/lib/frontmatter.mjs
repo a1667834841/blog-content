@@ -219,6 +219,9 @@ export function normalizeMarkdownBody(body) {
       /\[!\[([^\]]*)\]\((?:[A-Za-z]:\\[^)]*)\)\]\((https?:\/\/[^)]+)\)/gu,
       "![$1]($2)",
     )
+    // Some sources include Slate editor <a data-slate-...> wrappers.
+    // Drop the extra attributes while keeping link text.
+    .replace(/<a\b[^>]*data-slate-[^>]*>/giu, "<a>")
     .trimStart();
 
   // Some imported notes contain Slate editor wrappers like:

@@ -1,0 +1,44 @@
+---
+title: "spring管理bean之间的协同方式"
+slug: "spring管理bean之间的协同方式"
+date: "2022-03-30T17:06:46+08:00"
+lastmod: "2022-03-30T17:06:46+08:00"
+draft: false
+summary: ""
+description: ""
+source:
+  permalink: "/pages/396b8c/"
+categories:
+  - "知识库"
+  - "基础组件"
+  - "spring"
+  - "md"
+tags: []
+showToc: true
+TocOpen: false
+---
+<iframe :src="$withBase('/markmap/spring管理bean之间的协同的方式.html')" width="100%" height="400" frameborder="0" scrolling="No" leftmargin="0" topmargin="0"></iframe>
+  
+# spring管理bean互相协同的方式
+
+## Dependency Injection（依赖注入）
+
+### Constructor-based Dependency Injection（构造方法注入）
+
+#### Autowired注入
+
+#### xml配置
+
+### Setter-based Dependency Injection（set方法注入）
+
+#### Autowired注入
+
+#### xml配置
+
+## Method Injection（方法注入，通过代理方式注入）
+
+### 通过applcationContext容器获取bean注入
+
+### Lookup Method Injection（通过@LookUp注解注入）
+
+### Arbitrary Method Replacement（xml配置replace method）
