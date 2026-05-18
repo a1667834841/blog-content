@@ -101,6 +101,8 @@ export function normalizeFrontmatter(input) {
   const date = String(input.date || "2026-05-18T00:00:00+08:00").trim();
   const description = String(input.description || "").trim();
   const summary = String(input.summary || description || "").trim();
+  const rawSlug = input.slug;
+  const slug = rawSlug == null ? undefined : String(rawSlug).trim();
   const tags = Array.isArray(input.tags)
     ? input.tags.map((tag) => String(tag).trim()).filter(Boolean)
     : [];
@@ -110,7 +112,7 @@ export function normalizeFrontmatter(input) {
 
   return {
     title,
-    slug: String(input.slug || "untitled").trim() || "untitled",
+    ...(slug ? { slug } : {}),
     date,
     lastmod: String(input.lastmod || date).trim() || date,
     draft: false,
@@ -118,6 +120,8 @@ export function normalizeFrontmatter(input) {
     description,
     categories,
     tags,
+    showToc: input.showToc ?? true,
+    TocOpen: input.TocOpen ?? false,
   };
 }
 

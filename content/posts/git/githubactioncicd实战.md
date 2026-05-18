@@ -10,6 +10,8 @@ categories:
   - "工具与部署"
   - "git"
 tags: []
+showToc: true
+TocOpen: false
 ---
 # github action CI/CD 实战
 

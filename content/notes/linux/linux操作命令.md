@@ -10,6 +10,8 @@ categories:
   - "笔记"
 tags:
   - "linux"
+showToc: true
+TocOpen: false
 ---
 # liunx端口c操作
 
