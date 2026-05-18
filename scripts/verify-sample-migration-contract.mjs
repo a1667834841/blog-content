@@ -41,6 +41,10 @@ function getValueAtPath(object, propertyPath) {
   return propertyPath.split(".").reduce((value, segment) => value?.[segment], object);
 }
 
+function isIso8601WithOffset(value) {
+  return typeof value === "string" && /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:Z|[+-]\d{2}:\d{2})$/u.test(value);
+}
+
 async function verifySourceFixture(entry, sourceRoot) {
   const sourcePath = path.join(sourceRoot, entry.source);
   const markdown = await fs.readFile(sourcePath, "utf8");
@@ -108,6 +112,14 @@ async function verifyEntry(entry, contract) {
     if (!(requiredField in data)) {
       failures.push(`missing required frontmatter field ${JSON.stringify(requiredField)}`);
     }
+  }
+
+  if ("date" in data && !isIso8601WithOffset(data.date)) {
+    failures.push(`date must be ISO8601 with timezone, got ${JSON.stringify(data.date)}`);
+  }
+
+  if ("lastmod" in data && !isIso8601WithOffset(data.lastmod)) {
+    failures.push(`lastmod must be ISO8601 with timezone, got ${JSON.stringify(data.lastmod)}`);
   }
 
   if (!entry.targetPath.startsWith(expectedPrefix)) {

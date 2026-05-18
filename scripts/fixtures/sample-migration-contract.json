@@ -28,7 +28,8 @@
   "forbiddenBodyMarkers": [
     "DeepSeek-R1满血版",
     "思考完成",
-    "好的，用户现在需要介绍CI/CD工具"
+    "好的，用户现在需要介绍CI/CD工具",
+    "data-slate-"
   ],
   "sourceFrontmatterFixtures": [
     {

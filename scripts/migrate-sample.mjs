@@ -10,6 +10,7 @@ import {
   normalizeMarkdownBody,
   parseFrontmatter,
   stringifyFrontmatter,
+  toIso8601Shanghai,
 } from "./lib/frontmatter.mjs";
 import {
   slugifySegment,
@@ -116,15 +117,19 @@ function buildTargetPath(item, title) {
 async function migrateItem(item, sourceRoot) {
   const sourcePath = path.join(sourceRoot, item.source);
   const sourceText = await fs.readFile(sourcePath, "utf8");
+  const sourceStat = await fs.stat(sourcePath);
   const { data, body } = parseFrontmatter(sourceText);
   const cleanedBody = normalizeMarkdownBody(body);
   const title = deriveTitle(item, data, cleanedBody);
   const { slug, targetPath } = buildTargetPath(item, title);
 
+  const derivedDate = data.date ? data.date : toIso8601Shanghai(sourceStat.mtime);
   const frontmatter = normalizeFrontmatter({
     ...data,
     title,
     slug,
+    date: derivedDate,
+    lastmod: data.lastmod || derivedDate,
   });
 
   await fs.mkdir(path.dirname(targetPath), { recursive: true });

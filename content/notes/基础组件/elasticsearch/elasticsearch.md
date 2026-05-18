@@ -1,8 +1,8 @@
 ---
 title: "elasticsearch"
 slug: "elasticsearch"
-date: "2022-01-18 13:16:51"
-lastmod: "2022-01-18 13:16:51"
+date: "2022-01-18T13:16:51+08:00"
+lastmod: "2022-01-18T13:16:51+08:00"
 draft: false
 summary: ""
 description: ""

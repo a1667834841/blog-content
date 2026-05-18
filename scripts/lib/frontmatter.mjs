@@ -211,7 +211,7 @@ export function extractFirstHeading(body) {
 }
 
 export function normalizeMarkdownBody(body) {
-  return body
+  const normalized = body
     .replace(/\r\n/gu, "\n")
     .replace(/\r/gu, "\n")
     .replace(/^\[toc\]\n*/gimu, "")
@@ -220,11 +220,55 @@ export function normalizeMarkdownBody(body) {
       "![$1]($2)",
     )
     .trimStart();
+
+  // Some imported notes contain Slate editor wrappers like:
+  // <span data-slate-...><span ...>text</span></span>
+  // Strip spans to keep the Markdown body readable.
+  if (normalized.includes("data-slate-")) {
+    return normalized
+      .replace(/<\/span>/giu, "")
+      .replace(/<span\b[^>]*>/giu, "")
+      .trimStart();
+  }
+
+  return normalized;
+}
+
+function pad2(value) {
+  return String(value).padStart(2, "0");
+}
+
+export function toIso8601Shanghai(date) {
+  // Format as YYYY-MM-DDTHH:mm:ss+08:00 using UTC components shifted by +08:00.
+  const offsetMinutes = 8 * 60;
+  const shifted = new Date(date.getTime() + offsetMinutes * 60 * 1000);
+  return (
+    `${shifted.getUTCFullYear()}-${pad2(shifted.getUTCMonth() + 1)}-${pad2(shifted.getUTCDate())}` +
+    `T${pad2(shifted.getUTCHours())}:${pad2(shifted.getUTCMinutes())}:${pad2(shifted.getUTCSeconds())}+08:00`
+  );
+}
+
+function normalizeDateString(value) {
+  const raw = String(value ?? "").trim();
+  if (!raw) return "";
+
+  // Already ISO-ish with timezone.
+  if (/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:Z|[+-]\d{2}:\d{2})$/u.test(raw)) {
+    return raw;
+  }
+
+  // Common VuePress frontmatter: YYYY-MM-DD HH:mm:ss
+  const match = raw.match(/^(\d{4}-\d{2}-\d{2})\s+(\d{2}:\d{2}:\d{2})$/u);
+  if (match) {
+    return `${match[1]}T${match[2]}+08:00`;
+  }
+
+  return raw;
 }
 
 export function normalizeFrontmatter(input) {
   const title = String(input.title || "Untitled").trim() || "Untitled";
-  const date = String(input.date || "2026-05-18T00:00:00+08:00").trim();
+  const date = normalizeDateString(input.date);
   const description = String(input.description || "").trim();
   const summary = String(input.summary || description || "").trim();
   const rawSlug = input.slug;
@@ -242,8 +286,8 @@ export function normalizeFrontmatter(input) {
   return {
     title,
     ...(slug ? { slug } : {}),
-    date,
-    lastmod: String(input.lastmod || date).trim() || date,
+    ...(date ? { date } : {}),
+    ...(date ? { lastmod: normalizeDateString(input.lastmod || date) || date } : {}),
     draft: false,
     summary,
     description,

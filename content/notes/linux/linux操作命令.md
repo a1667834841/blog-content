@@ -1,8 +1,8 @@
 ---
 title: "linux操作命令"
 slug: "linux操作命令"
-date: "2021-01-30 00:00:00"
-lastmod: "2021-01-30 00:00:00"
+date: "2021-01-30T00:00:00+08:00"
+lastmod: "2021-01-30T00:00:00+08:00"
 draft: false
 summary: ""
 description: ""

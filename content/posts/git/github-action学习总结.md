@@ -1,8 +1,8 @@
 ---
 title: "github action学习总结"
 slug: "github-action学习总结"
-date: "2022-01-13 17:57:26"
-lastmod: "2022-01-13 17:57:26"
+date: "2022-01-13T17:57:26+08:00"
+lastmod: "2022-01-13T17:57:26+08:00"
 draft: false
 summary: ""
 description: ""
