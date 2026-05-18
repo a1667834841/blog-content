@@ -9,8 +9,45 @@ function unquote(value) {
   return value;
 }
 
+function stripInlineComment(value) {
+  let inSingleQuote = false;
+  let inDoubleQuote = false;
+
+  for (let index = 0; index < value.length; index += 1) {
+    const character = value[index];
+    const previous = value[index - 1];
+
+    if (character === "'" && !inDoubleQuote && previous !== "\\") {
+      inSingleQuote = !inSingleQuote;
+      continue;
+    }
+
+    if (character === '"' && !inSingleQuote && previous !== "\\") {
+      inDoubleQuote = !inDoubleQuote;
+      continue;
+    }
+
+    if (!inSingleQuote && !inDoubleQuote && character === "#") {
+      if (index === 0 || /\s/u.test(previous)) {
+        return value.slice(0, index).trimEnd();
+      }
+    }
+  }
+
+  return value.trimEnd();
+}
+
+function getIndentation(line) {
+  const match = line.match(/^ */u);
+  return match ? match[0].length : 0;
+}
+
+function isBlankLine(line) {
+  return stripInlineComment(line).trim() === "";
+}
+
 function parseScalar(value) {
-  const trimmed = value.trim();
+  const trimmed = stripInlineComment(value).trim();
 
   if (trimmed === "") {
     return "";
@@ -24,11 +61,132 @@ function parseScalar(value) {
     return false;
   }
 
+  if (trimmed === "[]") {
+    return [];
+  }
+
+  if (trimmed === "{}") {
+    return {};
+  }
+
   return unquote(trimmed);
 }
 
 function quoteYamlString(value) {
   return JSON.stringify(String(value ?? ""));
+}
+
+function parseArray(lines, startIndex, indentation) {
+  const values = [];
+  let index = startIndex;
+
+  while (index < lines.length) {
+    const line = lines[index];
+
+    if (isBlankLine(line)) {
+      index += 1;
+      continue;
+    }
+
+    const lineIndentation = getIndentation(line);
+
+    if (lineIndentation < indentation) {
+      break;
+    }
+
+    if (lineIndentation !== indentation) {
+      break;
+    }
+
+    const match = line.slice(indentation).match(/^- ?(.*)$/u);
+
+    if (!match) {
+      break;
+    }
+
+    const [, rawValue] = match;
+    const value = parseScalar(rawValue);
+
+    if (value !== "") {
+      values.push(value);
+    }
+
+    index += 1;
+  }
+
+  return { value: values, nextIndex: index };
+}
+
+function parseObject(lines, startIndex, indentation) {
+  const data = {};
+  let index = startIndex;
+
+  while (index < lines.length) {
+    const line = lines[index];
+
+    if (isBlankLine(line)) {
+      index += 1;
+      continue;
+    }
+
+    const lineIndentation = getIndentation(line);
+
+    if (lineIndentation < indentation) {
+      break;
+    }
+
+    if (lineIndentation !== indentation) {
+      break;
+    }
+
+    const keyMatch = line
+      .slice(indentation)
+      .match(/^([A-Za-z0-9_-]+):(?:\s*(.*))?$/u);
+
+    if (!keyMatch) {
+      index += 1;
+      continue;
+    }
+
+    const [, key, rawValue = ""] = keyMatch;
+    const parsedScalar = parseScalar(rawValue);
+
+    if (parsedScalar !== "") {
+      data[key] = parsedScalar;
+      index += 1;
+      continue;
+    }
+
+    let lookaheadIndex = index + 1;
+
+    while (lookaheadIndex < lines.length && isBlankLine(lines[lookaheadIndex])) {
+      lookaheadIndex += 1;
+    }
+
+    if (lookaheadIndex >= lines.length) {
+      data[key] = "";
+      index += 1;
+      continue;
+    }
+
+    const nextIndentation = getIndentation(lines[lookaheadIndex]);
+
+    if (nextIndentation <= lineIndentation) {
+      data[key] = "";
+      index += 1;
+      continue;
+    }
+
+    const nextTrimmed = lines[lookaheadIndex].slice(nextIndentation);
+    const parsedChild = nextTrimmed.startsWith("-")
+      ? parseArray(lines, lookaheadIndex, nextIndentation)
+      : parseObject(lines, lookaheadIndex, nextIndentation);
+
+    data[key] = parsedChild.value;
+    index = parsedChild.nextIndex;
+  }
+
+  return { value: data, nextIndex: index };
 }
 
 export function parseFrontmatter(markdown) {
@@ -40,44 +198,8 @@ export function parseFrontmatter(markdown) {
   }
 
   const lines = match[1].split("\n");
-  const data = {};
-
-  for (let index = 0; index < lines.length; index += 1) {
-    const line = lines[index];
-    const keyMatch = line.match(/^([A-Za-z0-9_]+):(?:\s*(.*))?$/u);
-
-    if (!keyMatch) {
-      continue;
-    }
-
-    const [, key, rawValue = ""] = keyMatch;
-
-    if (rawValue.trim() !== "") {
-      data[key] = parseScalar(rawValue);
-      continue;
-    }
-
-    const arrayValues = [];
-
-    while (index + 1 < lines.length) {
-      const nextLine = lines[index + 1];
-      const arrayMatch = nextLine.match(/^\s*-\s*(.*)$/u);
-
-      if (!arrayMatch) {
-        break;
-      }
-
-      index += 1;
-      const value = parseScalar(arrayMatch[1]);
-      if (value !== "") {
-        arrayValues.push(value);
-      }
-    }
-
-    data[key] = arrayValues.length > 0 ? arrayValues : "";
-  }
-
-  return { data, body: match[2] };
+  const { value } = parseObject(lines, 0, 0);
+  return { data: value, body: match[2] };
 }
 
 export function extractFirstHeading(body) {
@@ -109,6 +231,9 @@ export function normalizeFrontmatter(input) {
   const categories = Array.isArray(input.categories)
     ? input.categories.map((category) => String(category).trim()).filter(Boolean)
     : [];
+  const sourcePermalink = String(
+    input.source?.permalink || input.permalink || "",
+  ).trim();
 
   return {
     title,
@@ -118,6 +243,7 @@ export function normalizeFrontmatter(input) {
     draft: false,
     summary,
     description,
+    ...(sourcePermalink ? { source: { permalink: sourcePermalink } } : {}),
     categories,
     tags,
     showToc: input.showToc ?? true,
@@ -125,29 +251,43 @@ export function normalizeFrontmatter(input) {
   };
 }
 
+function appendYaml(lines, key, value, indentation = 0) {
+  const prefix = " ".repeat(indentation);
+
+  if (Array.isArray(value)) {
+    if (value.length === 0) {
+      lines.push(`${prefix}${key}: []`);
+      return;
+    }
+
+    lines.push(`${prefix}${key}:`);
+    for (const item of value) {
+      lines.push(`${prefix}  - ${quoteYamlString(item)}`);
+    }
+    return;
+  }
+
+  if (value && typeof value === "object") {
+    lines.push(`${prefix}${key}:`);
+    for (const [childKey, childValue] of Object.entries(value)) {
+      appendYaml(lines, childKey, childValue, indentation + 2);
+    }
+    return;
+  }
+
+  if (typeof value === "boolean") {
+    lines.push(`${prefix}${key}: ${value}`);
+    return;
+  }
+
+  lines.push(`${prefix}${key}: ${quoteYamlString(value)}`);
+}
+
 export function stringifyFrontmatter(data) {
   const lines = ["---"];
 
   for (const [key, value] of Object.entries(data)) {
-    if (Array.isArray(value)) {
-      if (value.length === 0) {
-        lines.push(`${key}: []`);
-        continue;
-      }
-
-      lines.push(`${key}:`);
-      for (const item of value) {
-        lines.push(`  - ${quoteYamlString(item)}`);
-      }
-      continue;
-    }
-
-    if (typeof value === "boolean") {
-      lines.push(`${key}: ${value}`);
-      continue;
-    }
-
-    lines.push(`${key}: ${quoteYamlString(value)}`);
+    appendYaml(lines, key, value);
   }
 
   lines.push("---");

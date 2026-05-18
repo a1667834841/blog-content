@@ -17,7 +17,7 @@ import {
   stripOrderingPrefix,
 } from "./lib/slugify.mjs";
 
-const SOURCE_ROOT = "/Users/wuwenjing/Documents/blog-source";
+const DEFAULT_SOURCE_ROOT = "/Users/wuwenjing/Documents/blog-source";
 const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.resolve(SCRIPT_DIR, "..");
 const CONTENT_ROOT = path.join(REPO_ROOT, "content");
@@ -33,12 +33,33 @@ const SAMPLE_ITEMS = [
   { source: "docs/01.知识库/01.index.md", section: "notes" },
   { source: "docs/01.知识库/03.linux/02.linux操作命令.md", section: "notes" },
   { source: "docs/01.知识库/11.疑难杂症/02.幂等性解决方案.md", section: "notes" },
-  { source: "docs/02.工具与部署/04.git/05.githubActionCICD实战.md", section: "posts" },
+  { source: "docs/02.工具与部署/04.git/04.github action学习总结.md", section: "posts" },
   { source: "docs/02.工具与部署/01.操作手册/25.个人网站实现微信扫码登录.md", section: "posts" },
   { source: "docs/02.工具与部署/07.docker/02.docker相关软件安装.md", section: "posts" },
   { source: "docs/04.每月随笔/01.2023-12.md", section: "monthly" },
   { source: "docs/03.项目.md/01.项目计划.md", section: "projects" },
 ];
+
+function resolveSourceRoot(argv, env) {
+  let cliSourceRoot = "";
+
+  for (let index = 0; index < argv.length; index += 1) {
+    const argument = argv[index];
+
+    if (argument === "--source-root") {
+      cliSourceRoot = argv[index + 1] || "";
+      index += 1;
+      continue;
+    }
+
+    if (argument.startsWith("--source-root=")) {
+      cliSourceRoot = argument.slice("--source-root=".length);
+    }
+  }
+
+  const configuredRoot = (cliSourceRoot || env.BLOG_SOURCE_ROOT || DEFAULT_SOURCE_ROOT).trim();
+  return path.resolve(configuredRoot);
+}
 
 function deriveTitle(frontmatter, body) {
   const heading = extractFirstHeading(body);
@@ -73,8 +94,8 @@ function buildTargetPath(item, body, frontmatter) {
   };
 }
 
-async function migrateItem(item) {
-  const sourcePath = path.join(SOURCE_ROOT, item.source);
+async function migrateItem(item, sourceRoot) {
+  const sourcePath = path.join(sourceRoot, item.source);
   const sourceText = await fs.readFile(sourcePath, "utf8");
   const { data, body } = parseFrontmatter(sourceText);
   const cleanedBody = normalizeMarkdownBody(body);
@@ -103,13 +124,14 @@ async function migrateItem(item) {
 }
 
 async function main() {
+  const sourceRoot = resolveSourceRoot(process.argv.slice(2), process.env);
   const results = [];
 
   for (const item of SAMPLE_ITEMS) {
-    results.push(await migrateItem(item));
+    results.push(await migrateItem(item, sourceRoot));
   }
 
-  console.log(`Migrated ${results.length} representative sample files from ${SOURCE_ROOT}`);
+  console.log(`Migrated ${results.length} representative sample files from ${sourceRoot}`);
   for (const result of results) {
     console.log(`${result.section}: ${path.relative(REPO_ROOT, result.targetPath)}`);
   }

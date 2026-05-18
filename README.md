@@ -20,3 +20,8 @@ This repository stores only authored content and content-adjacent assets.
 
 - Representative sample migration expectations live in `scripts/fixtures/sample-migration-contract.json`
 - Verify the checked-in sample outputs with `node scripts/verify-sample-migration-contract.mjs`
+
+## Temporary compatibility shims
+
+- `content/search.md` intentionally keeps PaperMod's `layout: "search"` for Task 2 sample compatibility only
+- Treat that file as a temporary bridge until Task 3 moves theme-specific search wiring out of this content repo
