@@ -1,0 +1,60 @@
+{
+  "samples": [
+    {
+      "source": "docs/01.知识库/01.index.md",
+      "section": "notes",
+      "targetPath": "content/notes/后端知识图谱.md",
+      "slug": "后端知识图谱",
+      "draft": false
+    },
+    {
+      "source": "docs/01.知识库/03.linux/02.linux操作命令.md",
+      "section": "notes",
+      "targetPath": "content/notes/linux/linux操作命令.md",
+      "slug": "linux操作命令",
+      "draft": false
+    },
+    {
+      "source": "docs/01.知识库/11.疑难杂症/02.幂等性解决方案.md",
+      "section": "notes",
+      "targetPath": "content/notes/疑难杂症/幂等性解决方案.md",
+      "slug": "幂等性解决方案",
+      "draft": false
+    },
+    {
+      "source": "docs/02.工具与部署/04.git/05.githubActionCICD实战.md",
+      "section": "posts",
+      "targetPath": "content/posts/git/githubactioncicd实战.md",
+      "slug": "githubactioncicd实战",
+      "draft": false
+    },
+    {
+      "source": "docs/02.工具与部署/01.操作手册/25.个人网站实现微信扫码登录.md",
+      "section": "posts",
+      "targetPath": "content/posts/操作手册/个人网站实现微信扫码登录.md",
+      "slug": "个人网站实现微信扫码登录",
+      "draft": false
+    },
+    {
+      "source": "docs/02.工具与部署/07.docker/02.docker相关软件安装.md",
+      "section": "posts",
+      "targetPath": "content/posts/docker/docker相关软件安装.md",
+      "slug": "docker相关软件安装",
+      "draft": false
+    },
+    {
+      "source": "docs/04.每月随笔/01.2023-12.md",
+      "section": "monthly",
+      "targetPath": "content/monthly/2023-12.md",
+      "slug": "2023-12",
+      "draft": false
+    },
+    {
+      "source": "docs/03.项目.md/01.项目计划.md",
+      "section": "projects",
+      "targetPath": "content/projects/项目计划.md",
+      "slug": "项目计划",
+      "draft": false
+    }
+  ]
+}

@@ -15,3 +15,8 @@ This repository stores only authored content and content-adjacent assets.
 - Repository-managed images go in `static/images/...`
 - Markdown references images with absolute paths such as `/images/java/proxy.png`
 - Hugo, themes, build scripts, and deployment workflows do not belong here
+
+## Sample migration contract
+
+- Representative sample migration expectations live in `scripts/fixtures/sample-migration-contract.json`
+- Verify the checked-in sample outputs with `node scripts/verify-sample-migration-contract.mjs`
