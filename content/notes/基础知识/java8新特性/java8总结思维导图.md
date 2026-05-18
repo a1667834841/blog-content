@@ -12,12 +12,16 @@ categories:
   - "知识库"
   - "基础知识"
   - "java8新特性"
-tags: []
+tags:
+  - "知识库"
+  - "java8新特性"
+  - "Java 8"
 showToc: true
 TocOpen: false
 ---
 由于本人对java8的新特性还没有什么了解和学习，而工作中时常会用到，希望学习能对未来的编码工作起到一些帮助，特此总结。
 ### java8总结思维导图
 ![](https://cdn.nlark.com/yuque/0/2020/png/1089013/1598713774605-92677562-59af-4484-8082-df7fb21445e2.png)
+
 
 

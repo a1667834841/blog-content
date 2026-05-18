@@ -12,7 +12,11 @@ categories:
   - "笔记"
   - "java"
   - "tomcat如何工作"
-tags: []
+tags:
+  - "笔记"
+  - "java"
+  - "tomcat如何工作"
+  - "基础组件"
 showToc: true
 TocOpen: false
 ---
@@ -282,3 +286,4 @@ public class PrimitiveServlet implements Servlet {
 > URN = Universal Resource Name 统一资源名称，通过特定命名空间中的唯一名称或ID来标识资源。
 
 ![url_uri_diff](https://img.ggball.top/picGo/591228-20160116223301225-1866838315.png)
+

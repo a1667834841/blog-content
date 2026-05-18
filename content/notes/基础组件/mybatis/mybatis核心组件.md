@@ -12,7 +12,11 @@ categories:
   - "笔记"
   - "java"
   - "mybatis"
-tags: []
+tags:
+  - "笔记"
+  - "java"
+  - "mybatis"
+  - "基础组件"
 showToc: true
 TocOpen: false
 ---
@@ -109,5 +113,6 @@ ResultSetHandler用于在StatementHandler对象执行完查询操作或存储过
 ```
 
 ```
+
 
 

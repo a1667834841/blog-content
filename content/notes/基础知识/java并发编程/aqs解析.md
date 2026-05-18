@@ -12,7 +12,11 @@ categories:
   - "知识库"
   - "基础知识"
   - "java并发编程"
-tags: []
+tags:
+  - "知识库"
+  - "java并发编程"
+  - "Java"
+  - "并发"
 showToc: true
 TocOpen: false
 ---
@@ -300,3 +304,4 @@ public class SelfLockTest {
 1. 加锁和释放锁更加灵活，可设置超时时间，也可以设置成可中断加锁
 2. AQS可以自由实现公平锁和非公平锁。
 3. AQS底层都是利用cas设置值，避免了线程用户态到内核态之间的转换，减少CPU卡顿
+

@@ -12,7 +12,12 @@ categories:
   - "笔记"
   - "java"
   - "spring"
-tags: []
+tags:
+  - "笔记"
+  - "java"
+  - "spring"
+  - "基础组件"
+  - "事务"
 showToc: true
 TocOpen: false
 ---
@@ -144,5 +149,6 @@ class TransactionTestAServiceImpl implements TransactionTestAService {
     }
 }
 ```
+
 
 

@@ -12,7 +12,11 @@ categories:
   - "知识库"
   - "数据库"
   - "mysql"
-tags: []
+tags:
+  - "知识库"
+  - "数据库"
+  - "mysql"
+  - "事务"
 showToc: true
 TocOpen: false
 ---
@@ -163,5 +167,6 @@ ROLLBACK [WORK] TO [SAVEPOINT] 保存点名称;
 ```
 RELEASE SAVEPOINT 保存点名称;
 ```
+
 
 

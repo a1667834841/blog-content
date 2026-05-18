@@ -12,7 +12,10 @@ categories:
   - "知识库"
   - "基础知识"
   - "java网络编程"
-tags: []
+tags:
+  - "知识库"
+  - "java网络编程"
+  - "Java"
 showToc: true
 TocOpen: false
 ---
@@ -66,4 +69,5 @@ upstream backend{
    server 服务器的ip:端口;
 }
 ```
+
 

@@ -11,7 +11,9 @@ source:
 categories:
   - "笔记"
   - "tensorFlow"
-tags: []
+tags:
+  - "笔记"
+  - "tensorFlow"
 showToc: true
 TocOpen: false
 ---
@@ -39,3 +41,4 @@ docker run -it --name tensorflow1.0   -p 8888:8888 tensorflow/tensorflow:1.13.0r
 ![屏幕快照 2019-11-18 01.35.00.png](https://segmentfault.com/img/bVbAqUH)
 
 参考文章 [官方文档](
+

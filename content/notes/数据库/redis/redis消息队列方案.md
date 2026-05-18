@@ -12,7 +12,11 @@ categories:
   - "知识库"
   - "数据库"
   - "redis"
-tags: []
+tags:
+  - "知识库"
+  - "数据库"
+  - "redis"
+  - "消息队列"
 showToc: true
 TocOpen: false
 ---
@@ -126,3 +130,4 @@ XREADGROUP GROUP consumer-group-name consumer-name COUNT 1 STREAMS mystream >
 ```
 
 ![](https://static001.geekbang.org/resource/image/b2/14/b2d6581e43f573da6218e790bb8c6814.jpg)
+

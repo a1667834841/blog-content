@@ -12,7 +12,12 @@ categories:
   - "笔记"
   - "java"
   - "多线程"
-tags: []
+tags:
+  - "笔记"
+  - "java"
+  - "多线程"
+  - "java并发编程"
+  - "并发"
 showToc: true
 TocOpen: false
 ---
@@ -87,3 +92,4 @@ TocOpen: false
 > 所以要谈到并发编程的三个特性 **可见性，原子性，有序性**，解决了这三个问题并发问题也就引刃而解
 
 # 并发编程的三个特性
+

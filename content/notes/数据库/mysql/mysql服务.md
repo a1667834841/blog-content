@@ -12,7 +12,10 @@ categories:
   - "工具书"
   - "数据库"
   - "mysql"
-tags: []
+tags:
+  - "工具书"
+  - "数据库"
+  - "mysql"
 showToc: true
 TocOpen: false
 ---
@@ -21,5 +24,6 @@ windows下服务启动
 ```
 net start mysql
 ```
+
 
 

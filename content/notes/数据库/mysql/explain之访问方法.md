@@ -12,7 +12,10 @@ categories:
   - "知识库"
   - "数据库"
   - "mysql"
-tags: []
+tags:
+  - "知识库"
+  - "数据库"
+  - "mysql"
 showToc: true
 TocOpen: false
 ---
@@ -73,3 +76,4 @@ key_part2 , key_part3 列的值直接加到结果集中就行了。由于二级�
 出现只出现匹配部分列的情况。
 
 情况二：主键列可以是范围匹配
+

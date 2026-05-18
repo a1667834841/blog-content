@@ -12,7 +12,10 @@ categories:
   - "知识库"
   - "基础知识"
   - "java集合"
-tags: []
+tags:
+  - "知识库"
+  - "java集合"
+  - "Java"
 showToc: true
 TocOpen: false
 ---
@@ -39,3 +42,4 @@ put流程：
 put流程
 1. 根据key的hash值获取到桶的位置，如果桶的首个节点为空，则利用cas赋值
 2. 如果桶的首个节点不为空，则进行链表操作或者红黑树上的节点添加，过程中已经加上了`synchronized `关键字
+

@@ -12,7 +12,12 @@ categories:
   - "笔记"
   - "java"
   - "spring"
-tags: []
+tags:
+  - "笔记"
+  - "java"
+  - "spring"
+  - "基础组件"
+  - "事务"
 showToc: true
 TocOpen: false
 ---
@@ -142,3 +147,4 @@ PROPAGATION_REQUIRED
 ```
 
 分析：因为方法 insertAAndB具有事务，且事务隔离级别是REQUIRED（如果当前没有事务，就创建一个新事务，如果当前存在事务，就加入该事务）,三个方法处于同一事务中，所以有异常，就会回滚
+

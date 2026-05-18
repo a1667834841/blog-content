@@ -12,7 +12,10 @@ categories:
   - "知识库"
   - "数据库"
   - "mysql"
-tags: []
+tags:
+  - "知识库"
+  - "数据库"
+  - "mysql"
 showToc: true
 TocOpen: false
 ---
@@ -189,5 +192,6 @@ InnoDB
 MyISAM
 - 不支持事务
 - 仅支持表锁
+
 
 

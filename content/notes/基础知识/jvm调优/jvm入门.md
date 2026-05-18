@@ -12,7 +12,11 @@ categories:
   - "笔记"
   - "java"
   - "jvm"
-tags: []
+tags:
+  - "笔记"
+  - "java"
+  - "jvm"
+  - "jvm调优"
 showToc: true
 TocOpen: false
 ---
@@ -83,3 +87,4 @@ Perl、Python、Ruby、MATLAB 等等
 # java是编译型语言还是解释型语言？
 
 答：两者都是，Java文件需要被编译成.class文件，字节码解释器负责解释.class文件为机器能理解的语言
+

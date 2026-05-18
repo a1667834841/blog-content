@@ -12,7 +12,10 @@ categories:
   - "笔记"
   - "java"
   - "maven"
-tags: []
+tags:
+  - "笔记"
+  - "java"
+  - "maven"
 showToc: true
 TocOpen: false
 ---
@@ -59,3 +62,4 @@ mvn -N io.takari:maven:wrapper -Dmaven=3.3.3
 ```
 
 产生的内容和第一种方式是一样的，只是目录结构不一样，maven-wrapper.jar和maven-wrapper.properties在".mvn/wrapper"目录下
+

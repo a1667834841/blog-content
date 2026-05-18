@@ -12,7 +12,10 @@ categories:
   - "知识库"
   - "数据库"
   - "redis"
-tags: []
+tags:
+  - "知识库"
+  - "数据库"
+  - "redis"
 showToc: true
 TocOpen: false
 ---
@@ -323,3 +326,4 @@ BITCOUNT uid:sign:3000:202008
 引用
 
 [有一亿个keys要统计，应该用哪种集合？](https://ggball.top/pages/226b6c/#%E4%BA%8C%E5%80%BC%E7%8A%B6%E6%80%81%E7%BB%9F%E8%AE%A1)
+

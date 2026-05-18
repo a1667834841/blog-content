@@ -11,7 +11,9 @@ source:
 categories:
   - "工具书"
   - "操作手册"
-tags: []
+tags:
+  - "工具书"
+  - "Redis"
 showToc: true
 TocOpen: false
 ---
@@ -264,3 +266,4 @@ GET x
  （2）sysctl vm.overcommit_memory=1
 
  （3）echo 1 > /proc/sys/vm/overcommit_memory
+

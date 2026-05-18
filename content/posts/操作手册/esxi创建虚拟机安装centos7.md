@@ -11,7 +11,10 @@ source:
 categories:
   - "工具与部署"
   - "操作手册"
-tags: []
+tags:
+  - "工具与部署"
+  - "Linux"
+  - "ESXi"
 showToc: true
 TocOpen: false
 ---
@@ -52,3 +55,4 @@ centos7镜像地址：`http://centos.intergenia.de/7.9.2009/isos/x86_64/CentOS-7
 centos7 一般都是默认下一项，或者参考下面
 
 https://segmentfault.com/a/1190000024439813
+

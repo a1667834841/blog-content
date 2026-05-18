@@ -12,7 +12,11 @@ categories:
   - "工具与部署"
   - "部署"
   - "mysql"
-tags: []
+tags:
+  - "工具与部署"
+  - "部署"
+  - "mysql"
+  - "Linux"
 showToc: true
 TocOpen: false
 ---
@@ -477,3 +481,4 @@ my.cnf中去掉basedir=/data/mysql
 
 三.问题解决：
   在root用户下，删除/tmp/mysql3306.sock文件，再重启mysql。
+

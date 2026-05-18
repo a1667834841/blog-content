@@ -12,7 +12,11 @@ categories:
   - "笔记"
   - "java"
   - "jvm"
-tags: []
+tags:
+  - "笔记"
+  - "java"
+  - "jvm"
+  - "jvm调优"
 showToc: true
 TocOpen: false
 ---
@@ -887,6 +891,7 @@ OOM产生的原因多种多样，有些程序未必产生OOM，不断FGC(CPU飙�
    1. jmap -heap pid
    2. jmap -histo pid
    3. jmap -clstats pid
+
 
 
 

@@ -12,7 +12,11 @@ categories:
   - "笔记"
   - "java"
   - "jvm"
-tags: []
+tags:
+  - "笔记"
+  - "java"
+  - "jvm"
+  - "jvm调优"
 showToc: true
 TocOpen: false
 ---
@@ -81,3 +85,4 @@ CPU为了提高指令执行效率，会在一条指令执行过程中（比如�
 防止指令重排的手段
 
 ![image-20210405000035100](https://img.ggball.top/image-20210405000035100.png)
+

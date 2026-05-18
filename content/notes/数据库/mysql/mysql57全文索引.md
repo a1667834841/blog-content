@@ -12,7 +12,10 @@ categories:
   - "工具书"
   - "数据库"
   - "mysql"
-tags: []
+tags:
+  - "工具书"
+  - "数据库"
+  - "mysql"
 showToc: true
 TocOpen: false
 ---
@@ -414,3 +417,4 @@ from t_article where MATCH (content) AGAINST ('团结 力量' IN BOOLEAN MODE);
 5）如果要导入大数据集，使用**先导入**数据，**再**在表上**创建全文索引**的方式，要比先在表上创建全文索引再导入数据的方式快很多。
 
  
+

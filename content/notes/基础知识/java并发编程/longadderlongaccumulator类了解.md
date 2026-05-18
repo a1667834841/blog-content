@@ -12,7 +12,11 @@ categories:
   - "知识库"
   - "基础知识"
   - "java并发编程"
-tags: []
+tags:
+  - "知识库"
+  - "java并发编程"
+  - "Java"
+  - "并发"
 showToc: true
 TocOpen: false
 ---
@@ -170,3 +174,4 @@ LongAdder，LongAccumulator
     	- 将add的值和原先的值设置到原来位置上
       - 如果设置值的时候cas失败
     	- 如果cells数组大小小于cpu个数，则进行扩容
+

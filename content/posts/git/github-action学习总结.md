@@ -11,7 +11,11 @@ source:
 categories:
   - "工具与部署"
   - "git"
-tags: []
+tags:
+  - "工具与部署"
+  - "git"
+  - "GitHub Actions"
+  - "GitHub"
 showToc: true
 TocOpen: false
 ---
@@ -226,4 +230,5 @@ Action metadata
 - 设置入参
 
 - 利用action的outputs作为另外的action的入参
+
 

@@ -12,7 +12,10 @@ categories:
   - "知识库"
   - "数据库"
   - "redis"
-tags: []
+tags:
+  - "知识库"
+  - "数据库"
+  - "redis"
 showToc: true
 TocOpen: false
 ---
@@ -246,6 +249,7 @@ redis: aof 先执行命令，再写aof日志（好处就是 1.避免错误命令
 >引用 《redis设计与实现》
 
 ![image-20221020140710803](https://img.ggball.top/img/image-20221020140710803.png?picGo)
+
 
 
 

@@ -12,7 +12,10 @@ categories:
   - "工具与部署"
   - "部署"
   - "mysql"
-tags: []
+tags:
+  - "工具与部署"
+  - "部署"
+  - "mysql"
 showToc: true
 TocOpen: false
 ---
@@ -118,3 +121,4 @@ mysql> grant replication slave on *.* to 'slave'@'%' identified by 'mysql@123';
   ```
 
   查看结果： ![在这里插入图片描述](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/4100e0d8129141c9b8ad4b5f88a628e9~tplv-k3u1fbpfcp-zoom-in-crop-mark:1304:0:0:0.awebp)
+

@@ -11,7 +11,9 @@ source:
 categories:
   - "工具与部署"
   - "maven"
-tags: []
+tags:
+  - "工具与部署"
+  - "maven"
 showToc: true
 TocOpen: false
 ---
@@ -198,3 +200,4 @@ Profile Build包含了基本的build元素，而Project Build还包含两个特�
 Dependency
 
 默认会将项目的依赖复制到target/myProject/WEB-INF/lib
+

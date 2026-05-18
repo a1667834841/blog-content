@@ -13,7 +13,11 @@ categories:
   - "基础知识"
   - "java网络编程"
   - "netty"
-tags: []
+tags:
+  - "知识库"
+  - "java网络编程"
+  - "netty"
+  - "Java"
 showToc: true
 TocOpen: false
 ---
@@ -56,3 +60,4 @@ TocOpen: false
 - 将消息分为消息头和消息体，消息头中包含表示消息总长度（或者消息体长度）的字段，通常设计思路为消息头的第一个字段使用int32来表示消息
   的总长度；
 - 更复杂的应用层协议。
+

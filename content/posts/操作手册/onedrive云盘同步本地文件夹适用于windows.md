@@ -11,7 +11,10 @@ source:
 categories:
   - "工具书"
   - "操作手册"
-tags: []
+tags:
+  - "工具书"
+  - "Windows"
+  - "OneDrive"
 showToc: true
 TocOpen: false
 ---
@@ -57,3 +60,4 @@ Target 指定新链接引用的路径（绝对路径或者相对路径均可）
 
 到这里，所有的步骤就完成了，你可以尝试进行添加文件，删除文件操作。你会发现，两个不同地址的文件随时在保持着同步（同一个文件拥有了两个地址：原地址和Onedrive目录下的地址）。同理，当打开Onedrive文件同步功能是，该目录下的文件也与云端保持着一致。
 ![image-20210815210051082](https://img.ggball.top/picGo/image-20210815210051082.png)
+

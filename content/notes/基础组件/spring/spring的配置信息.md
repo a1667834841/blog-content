@@ -12,7 +12,10 @@ categories:
   - "知识库"
   - "基础组件"
   - "spring"
-tags: []
+tags:
+  - "知识库"
+  - "基础组件"
+  - "spring"
 showToc: true
 TocOpen: false
 ---
@@ -46,3 +49,4 @@ spring的配置信息
 ### 外部属性配置
 
 - javaApi （@Value注解，通过配置外部配置文件，影响bean属性）
+

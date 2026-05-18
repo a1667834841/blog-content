@@ -12,7 +12,10 @@ categories:
   - "知识库"
   - "数据库"
   - "mysql"
-tags: []
+tags:
+  - "知识库"
+  - "数据库"
+  - "mysql"
 showToc: true
 TocOpen: false
 ---
@@ -219,3 +222,4 @@ MySQL 版本是 5.7 ，它的默认行格式就是 Dynamic ，这俩行格式和
 ### Compressed行格式
 
 Compressed 行格式和 Dynamic 不同的一点是， Compressed 行格式会采用压缩算法对页面进行压缩，以节省空间。
+

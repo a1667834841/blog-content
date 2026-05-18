@@ -11,7 +11,9 @@ source:
 categories:
   - "笔记"
   - "linux"
-tags: []
+tags:
+  - "笔记"
+  - "linux"
 showToc: true
 TocOpen: false
 ---
@@ -21,5 +23,6 @@ ps -eo pmem,pcpu,rss,vsize,args | sort -k 1 -r | less
 ```
 
 ![img](https://img2018.cnblogs.com/blog/1158674/201903/1158674-20190319134154605-495483923.png)
+
 
 

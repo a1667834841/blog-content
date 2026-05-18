@@ -11,7 +11,11 @@ source:
 categories:
   - "工具与部署"
   - "测试"
-tags: []
+tags:
+  - "工具与部署"
+  - "测试"
+  - "Appium"
+  - "微信"
 showToc: true
 TocOpen: false
 ---
@@ -230,5 +234,6 @@ chrome://inspect/#devices
         }
     }
 ```
+
 
 

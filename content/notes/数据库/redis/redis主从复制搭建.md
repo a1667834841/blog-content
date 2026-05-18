@@ -12,7 +12,10 @@ categories:
   - "知识库"
   - "数据库"
   - "redis"
-tags: []
+tags:
+  - "知识库"
+  - "数据库"
+  - "redis"
 showToc: true
 TocOpen: false
 ---
@@ -240,3 +243,4 @@ q111
 ![image-20221031155947820](https://img.ggball.top/img/image-20221031155947820.png?picGo)
 
 那么需要将主节点的配置文件 `protected-mode`置为`no`
+

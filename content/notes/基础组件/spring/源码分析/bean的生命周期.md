@@ -13,7 +13,11 @@ categories:
   - "基础组件"
   - "spring"
   - "md"
-tags: []
+tags:
+  - "知识库"
+  - "基础组件"
+  - "spring"
+  - "md"
 showToc: true
 TocOpen: false
 ---
@@ -326,3 +330,4 @@ bean的实例化：
 
 ## 资料：
 《spring揭秘》王福强
+

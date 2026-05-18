@@ -11,7 +11,12 @@ source:
 categories:
   - "笔记"
   - "中间件"
-tags: []
+tags:
+  - "笔记"
+  - "中间件"
+  - "基础组件"
+  - "消息队列"
+  - "RabbitMQ"
 showToc: true
 TocOpen: false
 ---
@@ -362,6 +367,7 @@ spring:
 - 生产者到 RabbitMQ：事务机制和 Confirm 机制，注意：事务机制和 Confirm 机制是互斥的， 两者不能共存，会导致 RabbitMQ 报错。
 - RabbitMQ 自身：持久化、集群、普通模式、镜像模式。
 - RabbitMQ 到消费者：basicAck 机制、死信队列、消息补偿机制。
+
 
 
 

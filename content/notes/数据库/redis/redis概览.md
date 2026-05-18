@@ -12,7 +12,10 @@ categories:
   - "知识库"
   - "数据库"
   - "redis"
-tags: []
+tags:
+  - "知识库"
+  - "数据库"
+  - "redis"
 showToc: true
 TocOpen: false
 ---
@@ -71,6 +74,7 @@ TocOpen: false
 
 
 ![img](https://kaito-blog-1253469779.cos.ap-beijing.myqcloud.com/2020/09/15996549004998.jpg)
+
 
 
 

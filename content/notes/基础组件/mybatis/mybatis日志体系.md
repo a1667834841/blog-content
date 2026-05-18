@@ -12,7 +12,11 @@ categories:
   - "笔记"
   - "java"
   - "mybatis"
-tags: []
+tags:
+  - "笔记"
+  - "java"
+  - "mybatis"
+  - "基础组件"
 showToc: true
 TocOpen: false
 ---
@@ -90,3 +94,4 @@ Constructor对象在LogFactory对象里，然后继续执行tryImplementation、
 ## 总结
 
 三种配置日志框架的方法，了解怎么把日志实现交给mybatis，mybatis如何设置日志框架的， 日志框架设计的很巧妙，接口和实现完全分开来，用户可以随意搭配实现。
+

@@ -12,7 +12,10 @@ categories:
   - "工具书"
   - "数据库"
   - "mysql"
-tags: []
+tags:
+  - "工具书"
+  - "数据库"
+  - "mysql"
 showToc: true
 TocOpen: false
 ---
@@ -130,5 +133,6 @@ PS：为了防止再出现升级后`SQL_Mode`改变，以后在配置文件中�
 
 
 [博客转发](https://www.cnblogs.com/dotnetcrazy/p/10374091.html#_map4))
+
 
 

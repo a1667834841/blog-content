@@ -12,7 +12,11 @@ categories:
   - "笔记"
   - "java"
   - "mybatis"
-tags: []
+tags:
+  - "笔记"
+  - "java"
+  - "mybatis"
+  - "基础组件"
 showToc: true
 TocOpen: false
 ---
@@ -23,3 +27,4 @@ TocOpen: false
 ## 执行器结构
 
 ![image-20210318230608196](https://img.ggball.top/image-20210318230608196.png)
+

@@ -11,7 +11,10 @@ source:
 categories:
   - "工具与部署"
   - "chatgpt"
-tags: []
+tags:
+  - "工具与部署"
+  - "chatgpt"
+  - "Prompt"
 showToc: true
 TocOpen: false
 ---
@@ -85,6 +88,7 @@ xxxxx
 
 
 ![交差的prompt](https://img.ggball.top/picGo/faf8885e45704752a5a73631d0dfb266.png)
+
 
 
 

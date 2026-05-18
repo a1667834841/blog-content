@@ -11,7 +11,10 @@ source:
 categories:
   - "工具书"
   - "操作手册"
-tags: []
+tags:
+  - "工具书"
+  - "MySQL"
+  - "Linux"
 showToc: true
 TocOpen: false
 ---
@@ -22,3 +25,4 @@ https://www.jianshu.com/p/1dab9a4d0d5f
 ### mysql-server下载过慢问题解决
 
 https://blog.csdn.net/downmoon/article/details/103159231
+

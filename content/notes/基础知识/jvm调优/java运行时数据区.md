@@ -12,7 +12,11 @@ categories:
   - "笔记"
   - "java"
   - "jvm"
-tags: []
+tags:
+  - "笔记"
+  - "java"
+  - "jvm"
+  - "jvm调优"
 showToc: true
 TocOpen: false
 ---
@@ -123,3 +127,4 @@ invoke
 ![image-20210405151204316](D:\project\vscode\vuepress-theme-reco-demo\my-blog\blogs\笔记\java\jvm\java运行时数据区.assets\image-20210405151204316.png)
 
 注意：非静态方法的局部变量表，首个局部变量是this
+

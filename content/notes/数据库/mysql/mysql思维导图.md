@@ -12,7 +12,10 @@ categories:
   - "知识库"
   - "数据库"
   - "mysql"
-tags: []
+tags:
+  - "知识库"
+  - "数据库"
+  - "mysql"
 showToc: true
 TocOpen: false
 ---
@@ -112,4 +115,5 @@ TocOpen: false
 ## 7. mysql日志
 
 ## 8. mysql锁
+
 

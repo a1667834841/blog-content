@@ -12,7 +12,11 @@ categories:
   - "知识库"
   - "基础知识"
   - "java并发编程"
-tags: []
+tags:
+  - "知识库"
+  - "java并发编程"
+  - "Java"
+  - "并发"
 showToc: true
 TocOpen: false
 ---
@@ -128,5 +132,6 @@ es.execute(()->{
   }
 });
 ```
+
 
 

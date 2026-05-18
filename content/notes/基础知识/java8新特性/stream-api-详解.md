@@ -12,7 +12,10 @@ categories:
   - "知识库"
   - "基础知识"
   - "java8新特性"
-tags: []
+tags:
+  - "知识库"
+  - "java8新特性"
+  - "Java 8"
 showToc: true
 TocOpen: false
 ---
@@ -614,4 +617,5 @@ Adult number: 77
 
 - 可以是无限的
    - 集合有固定大小，Stream 则不必。limit(n) 和 findFirst() 这类的 short-circuiting 操作可以对无限的 Stream 进行运算并很快完成。
+
 

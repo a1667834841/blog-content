@@ -11,7 +11,9 @@ source:
 categories:
   - "工具与部署"
   - "操作手册"
-tags: []
+tags:
+  - "工具与部署"
+  - "aiide"
 showToc: true
 TocOpen: false
 ---
@@ -80,5 +82,6 @@ Trae 由 字节跳动 公司开发。
 - 国内版
   - Doubao: 1.5Pro
   - DeepSeek: R1、V3
+
 
 

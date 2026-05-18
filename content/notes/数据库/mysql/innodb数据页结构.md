@@ -12,7 +12,10 @@ categories:
   - "知识库"
   - "数据库"
   - "mysql"
-tags: []
+tags:
+  - "知识库"
+  - "数据库"
+  - "mysql"
 showToc: true
 TocOpen: false
 ---
@@ -198,3 +201,4 @@ File Header 针对各种类型的页都通用，也就是说不同类型的页�
 ## 总结
 
 记录根据记录头中的，next_record连接成单向链表，并且会被分为组，组内的记录个数不超过8个，查找时利用二分查找，页中不仅包含记录数据还包含fileHeader,利用fileHeader中，pre_page和next_page可以将页连接成双向链表。
+

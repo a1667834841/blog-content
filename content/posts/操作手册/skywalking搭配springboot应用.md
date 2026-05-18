@@ -11,7 +11,11 @@ source:
 categories:
   - "工具书"
   - "操作手册"
-tags: []
+tags:
+  - "工具书"
+  - "Spring Boot"
+  - "Spring"
+  - "SkyWalking"
 showToc: true
 TocOpen: false
 ---
@@ -50,5 +54,6 @@ java -javaagent:/opt/software/skywalking/apache-skywalking-apm-bin/agent-mysql-b
 > 请求一下项目 sky-walking-ui就有记录了！
 
 ![image-20210616230954510](skyWalking搭配springboot应用 .assets/image-20210616230954510.png)
+
 
 

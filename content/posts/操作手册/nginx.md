@@ -11,7 +11,9 @@ source:
 categories:
   - "工具书"
   - "操作手册"
-tags: []
+tags:
+  - "工具书"
+  - "Nginx"
 showToc: true
 TocOpen: false
 ---
@@ -429,5 +431,6 @@ upstream foo {
 ## 高可用集群
 
 # nginx原理
+
 
 

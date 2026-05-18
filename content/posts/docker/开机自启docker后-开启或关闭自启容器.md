@@ -11,7 +11,9 @@ source:
 categories:
   - "工具与部署"
   - "docker"
-tags: []
+tags:
+  - "工具与部署"
+  - "docker"
 showToc: true
 TocOpen: false
 ---
@@ -32,3 +34,4 @@ docker update --restart=always <CONTAINER ID>
 ``` docker
 docker update --restart=no <CONTAINER ID>
 ```
+

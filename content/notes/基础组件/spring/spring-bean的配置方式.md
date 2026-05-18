@@ -11,7 +11,11 @@ source:
 categories:
   - "笔记"
   - "java"
-tags: []
+tags:
+  - "笔记"
+  - "java"
+  - "基础组件"
+  - "spring"
 showToc: true
 TocOpen: false
 ---
@@ -74,3 +78,4 @@ public class Dog {
 使用时，需要使用@Import注解 导入 ImportBeanDefinitionRegistrar 被实现类
 
 ![image-20210221152014282](https://img.ggball.top/picGo/image-20210221152014282.png)
+

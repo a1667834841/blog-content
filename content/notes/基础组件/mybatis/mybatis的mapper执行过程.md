@@ -12,10 +12,15 @@ categories:
   - "笔记"
   - "java"
   - "mybatis"
-tags: []
+tags:
+  - "笔记"
+  - "java"
+  - "mybatis"
+  - "基础组件"
 showToc: true
 TocOpen: false
 ---
 ![image-20211107161121595](https://img.ggball.top/picGo/image-20211107161121595.png)
+
 
 

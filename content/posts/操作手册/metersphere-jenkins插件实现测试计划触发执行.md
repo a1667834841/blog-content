@@ -11,7 +11,9 @@ source:
 categories:
   - "工具与部署"
   - "操作手册"
-tags: []
+tags:
+  - "工具与部署"
+  - "metersphere"
 showToc: true
 TocOpen: false
 ---
@@ -54,6 +56,7 @@ MeterSphere 是一站式开源持续测试平台，涵盖测试跟踪、接口�
 4. 这样每当执行biz项目cicd之后会自动触发，ms上的测试计划，执行完之后可以查看对应的测试报告
 ![测试报告](https://img.ggball.top/picGo/20230310115547.png)
 ![脚本覆盖率](https://img.ggball.top/picGo/20230310115618.png)
+
 
 
 

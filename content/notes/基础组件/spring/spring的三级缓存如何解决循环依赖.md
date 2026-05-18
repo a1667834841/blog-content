@@ -12,7 +12,11 @@ categories:
   - "知识库"
   - "基础组件"
   - "spring"
-tags: []
+tags:
+  - "知识库"
+  - "基础组件"
+  - "spring"
+  - "缓存"
 showToc: true
 TocOpen: false
 ---
@@ -115,3 +119,4 @@ DefaultSingletonBeanRegistry.java
 		return singletonObject;
 	}
 ```
+

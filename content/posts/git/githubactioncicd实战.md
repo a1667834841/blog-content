@@ -11,7 +11,10 @@ source:
 categories:
   - "工具与部署"
   - "git"
-tags: []
+tags:
+  - "工具与部署"
+  - "git"
+  - "GitHub Actions"
 showToc: true
 TocOpen: false
 ---
@@ -242,4 +245,5 @@ GithubActions类似于传统的CI/CD工具,都是使用代码配置脚本,执行
 ```
 
 这样就实现了一个完整的CI/CD流程，这里只是一个简单的例子,如果需要自己使用并且改造的话，可以参考我的[github仓库](https://github.com/a1667834841/dockerFile)
+
 

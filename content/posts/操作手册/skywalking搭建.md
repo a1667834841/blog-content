@@ -11,7 +11,9 @@ source:
 categories:
   - "工具书"
   - "操作手册"
-tags: []
+tags:
+  - "工具书"
+  - "SkyWalking"
 showToc: true
 TocOpen: false
 ---
@@ -422,5 +424,6 @@ systemctl enable skywaking.service
 # 重新启动
 systemctl restart skywaking.service
 ```
+
 
 

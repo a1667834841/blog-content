@@ -11,7 +11,10 @@ source:
 categories:
   - "工具与部署"
   - "测试"
-tags: []
+tags:
+  - "工具与部署"
+  - "测试"
+  - "Appium"
 showToc: true
 TocOpen: false
 ---
@@ -257,3 +260,4 @@ adb shell dumpsys activity | findstr “mResume”
 或者下载这个版本的[build-tools](https://androidsdkmanager.azurewebsites.net/Buildtools)
 
 ![image-20221010230529793](https://img.ggball.top/img/image-20221010230529793.png?picGo)
+

@@ -11,7 +11,9 @@ source:
 categories:
   - "工具书"
   - "操作手册"
-tags: []
+tags:
+  - "工具书"
+  - "oneuploader搭建"
 showToc: true
 TocOpen: false
 ---
@@ -220,5 +222,6 @@ dos2unix /root/rcup.sh
 ```
 D:\project\idea\OneList\OneDriveUploader\amd64\win>\OneDriveUploader.exe
 ```
+
 
 

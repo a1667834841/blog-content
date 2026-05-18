@@ -12,7 +12,10 @@ categories:
   - "知识库"
   - "数据库"
   - "mysql"
-tags: []
+tags:
+  - "知识库"
+  - "数据库"
+  - "mysql"
 showToc: true
 TocOpen: false
 ---
@@ -141,3 +144,4 @@ Pool 实例其实是由若干个 chunk 组成的，**一个 chunk 就代表一�
     ```
 
     
+

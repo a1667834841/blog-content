@@ -11,7 +11,9 @@ source:
 categories:
   - "工具与部署"
   - "操作手册"
-tags: []
+tags:
+  - "工具与部署"
+  - "Windows"
 showToc: true
 TocOpen: false
 ---
@@ -105,5 +107,6 @@ pip uninstall onnxruntime onnxruntime-gpu
 pip install onnxruntime-gpu==1.16.3
 ```
 对应issue：无
+
 
 

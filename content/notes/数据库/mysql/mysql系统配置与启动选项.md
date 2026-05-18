@@ -12,7 +12,10 @@ categories:
   - "知识库"
   - "数据库"
   - "mysql"
-tags: []
+tags:
+  - "知识库"
+  - "数据库"
+  - "mysql"
 showToc: true
 TocOpen: false
 ---
@@ -92,5 +95,6 @@ mysqld --default-storage-engine=MyISAM --max-connections=10
 ```
 SHOW VARIABLES [LIKE 匹配的模式];
 ```
+
 
 

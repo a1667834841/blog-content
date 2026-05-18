@@ -12,7 +12,11 @@ categories:
   - "笔记"
   - "java"
   - "mybatis"
-tags: []
+tags:
+  - "笔记"
+  - "java"
+  - "mybatis"
+  - "基础组件"
 showToc: true
 TocOpen: false
 ---
@@ -46,6 +50,7 @@ TocOpen: false
 sql执行流程
 
 映射配置
+
 
 
 

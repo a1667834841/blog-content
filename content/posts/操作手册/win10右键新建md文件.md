@@ -11,7 +11,9 @@ source:
 categories:
   - "工具书"
   - "操作手册"
-tags: []
+tags:
+  - "工具书"
+  - "Windows"
 showToc: true
 TocOpen: false
 ---
@@ -85,3 +87,4 @@ Typora编辑器
 2. 将属性修改为想要设置的Markdown文件图标
 
 [![img](https://stepneverstop.github.io/win-rightclick-create-md/20181229105300.png)](https://stepneverstop.github.io/win-rightclick-create-md/20181229105300.png)
+

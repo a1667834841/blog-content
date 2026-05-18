@@ -12,7 +12,11 @@ categories:
   - "笔记"
   - "java"
   - "jvm"
-tags: []
+tags:
+  - "笔记"
+  - "java"
+  - "jvm"
+  - "jvm调优"
 showToc: true
 TocOpen: false
 ---
@@ -153,3 +157,4 @@ https://cloud.tencent.com/developer/article/1482500
 cpu32位示例
 
 ![image-20210405005850001](https://img.ggball.top/image-20210405005850001.png)
+

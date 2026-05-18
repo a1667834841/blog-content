@@ -12,7 +12,9 @@ categories:
   - "知识库"
   - "基础知识"
   - "javaAgent"
-tags: []
+tags:
+  - "知识库"
+  - "javaAgent"
 showToc: true
 TocOpen: false
 ---
@@ -217,6 +219,7 @@ java -javaagent:D:\project\idea\ggball_test\agent_demo\agent\target\java_agent.j
 如果不被代理情况下 只会打印 hello,由于console class文件被替换 
 所以执行结果
 ![img_2.png](https://img.ggball.top/img/img_2.png?picGo)
+
 
 
 

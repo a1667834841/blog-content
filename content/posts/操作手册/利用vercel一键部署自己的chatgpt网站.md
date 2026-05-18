@@ -11,7 +11,10 @@ source:
 categories:
   - "工具与部署"
   - "操作手册"
-tags: []
+tags:
+  - "工具与部署"
+  - "ChatGPT"
+  - "Vercel"
 showToc: true
 TocOpen: false
 ---
@@ -109,3 +112,4 @@ value填自己的apikey
 
 
 > 文章内容的开头和结尾都是用chatgpt生成的，对文案工作者，真是太方便了！
+

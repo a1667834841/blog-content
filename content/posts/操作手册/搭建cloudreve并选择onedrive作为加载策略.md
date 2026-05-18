@@ -11,7 +11,10 @@ source:
 categories:
   - "工具书"
   - "操作手册"
-tags: []
+tags:
+  - "工具书"
+  - "Cloudreve"
+  - "OneDrive"
 showToc: true
 TocOpen: false
 ---
@@ -46,5 +49,6 @@ chmod +x ./cloudreve                               # 赋予执行权限
 初始管理员账号：admin@cloudreve.org
 初始管理员密码：fxrwlKC7
 ```
+
 
 

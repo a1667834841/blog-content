@@ -12,7 +12,10 @@ categories:
   - "工具书"
   - "数据库"
   - "mysql"
-tags: []
+tags:
+  - "工具书"
+  - "数据库"
+  - "mysql"
 showToc: true
 TocOpen: false
 ---
@@ -20,5 +23,6 @@ TocOpen: false
 -- 查询字节，字符长度
  select length(orderBillId),char_length(orderBillId) from tb_order_nc_history where id = 108
 ```
+
 
 

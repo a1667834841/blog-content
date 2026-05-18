@@ -11,7 +11,10 @@ source:
 categories:
   - "工具书"
   - "操作手册"
-tags: []
+tags:
+  - "工具书"
+  - "Docker"
+  - "GitLab"
 showToc: true
 TocOpen: false
 ---
@@ -422,3 +425,4 @@ docker push 172.20.9.3:5001/root/maven
 ![image.png](https://image-static.segmentfault.com/323/972/3239727844-600a3be9d0e77)
 
 https://segmentfault.com/a/1190000020593208
+

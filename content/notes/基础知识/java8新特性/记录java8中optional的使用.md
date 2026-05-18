@@ -12,7 +12,10 @@ categories:
   - "知识库"
   - "基础知识"
   - "java8新特性"
-tags: []
+tags:
+  - "知识库"
+  - "java8新特性"
+  - "Java 8"
 showToc: true
 TocOpen: false
 ---
@@ -229,6 +232,7 @@ public void whenFilter_thenOk() {
 Optional 是 Java 语言的有益补充 —— 它旨在**减少代码中的 NullPointerExceptions**，虽然还不能完全消除这些异常。
 它也是精心设计，自然融入 Java 8 函数式支持的功能。
 总的来说，**这个简单而强大的类有助于创建简单、可读性更强、比对应程序错误更少的程序。**
+
 
 
 

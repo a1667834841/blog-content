@@ -12,7 +12,11 @@ categories:
   - "笔记"
   - "java"
   - "mybatis"
-tags: []
+tags:
+  - "笔记"
+  - "java"
+  - "mybatis"
+  - "基础组件"
 showToc: true
 TocOpen: false
 ---
@@ -230,3 +234,4 @@ public class Invocation {
 ## 4、总结
 
 原来以为拦截器只是简单的使用下动态代理，看了mybatis的拦截器发现，一个经得起捶打的功能是不可能那么简单的，里面用到了动态代理解决mapper的实现问题，适配器模式用来解决结果对象，参数对象的映射，而且在我看来configuration类做了太多的工作，很多初始化的数据都能在里面找到，只要持有configuration对象，很多数据都可以直接拿到，避免现拿现查的麻烦。
+

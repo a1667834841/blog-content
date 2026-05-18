@@ -12,7 +12,11 @@ categories:
   - "笔记"
   - "java"
   - "spring"
-tags: []
+tags:
+  - "笔记"
+  - "java"
+  - "spring"
+  - "基础组件"
 showToc: true
 TocOpen: false
 ---

@@ -11,7 +11,10 @@ source:
 categories:
   - "工具与部署"
   - "git"
-tags: []
+tags:
+  - "工具与部署"
+  - "git"
+  - "GitHub"
 showToc: true
 TocOpen: false
 ---
@@ -39,4 +42,5 @@ git config --global http.sslVerify "false"
 ```sh
 git config --global --add remote.origin.proxy "ip:port"
 ```
+
 

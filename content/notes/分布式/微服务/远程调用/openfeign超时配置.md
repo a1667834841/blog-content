@@ -13,7 +13,12 @@ categories:
   - "java"
   - "springCloud"
   - "远程调用"
-tags: []
+tags:
+  - "笔记"
+  - "java"
+  - "springCloud"
+  - "远程调用"
+  - "分布式"
 showToc: true
 TocOpen: false
 ---
@@ -176,3 +181,4 @@ client(有可能是httpClient和okHttp)开始执行远程调用
 
 
 **结论：如果配置了feign配置，优先使用feign的配置，反之则使用 ribbon配置（ribbon默认超时时间为1s）**
+

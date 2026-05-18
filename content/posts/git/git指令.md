@@ -11,7 +11,9 @@ source:
 categories:
   - "工具与部署"
   - "git"
-tags: []
+tags:
+  - "工具与部署"
+  - "git"
 showToc: true
 TocOpen: false
 ---
@@ -344,3 +346,4 @@ git config --global --unset https.proxy
  ```
 
  转载自[常用 Git 命令清单](https://www.ruanyifeng.com/blog/2015/12/git-cheat-sheet.html)
+

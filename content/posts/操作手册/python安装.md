@@ -11,7 +11,9 @@ source:
 categories:
   - "工具与部署"
   - "操作手册"
-tags: []
+tags:
+  - "工具与部署"
+  - "python安装"
 showToc: true
 TocOpen: false
 ---
@@ -121,4 +123,5 @@ $ LD_RUN_PATH=/usr/local/sqlite3/lib sudo make install
 经过上述步骤后，应该就没有什么问题了，控制台输入python3进入环境
 
 **import sqlite3没报错说明ok**
+
 

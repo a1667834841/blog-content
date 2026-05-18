@@ -12,7 +12,10 @@ categories:
   - "知识库"
   - "数据库"
   - "redis"
-tags: []
+tags:
+  - "知识库"
+  - "数据库"
+  - "redis"
 showToc: true
 TocOpen: false
 ---
@@ -71,4 +74,5 @@ GET hello:key
 ```
 
 ![图片](https://static001.geekbang.org/resource/image/35/09/350abedefcdbc39d6a8a8f1874eb0809.jpg)
+
 

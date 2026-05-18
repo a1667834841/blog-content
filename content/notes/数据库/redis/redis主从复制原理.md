@@ -12,7 +12,10 @@ categories:
   - "知识库"
   - "数据库"
   - "redis"
-tags: []
+tags:
+  - "知识库"
+  - "数据库"
+  - "redis"
 showToc: true
 TocOpen: false
 ---
@@ -134,5 +137,6 @@ TocOpen: false
 
 
 **总结：学习主从连接过程，以及主服务器通过什么条件来判断进行部分复制还是全量复制。**
+
 
 

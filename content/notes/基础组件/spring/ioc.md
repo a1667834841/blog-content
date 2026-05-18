@@ -12,7 +12,11 @@ categories:
   - "笔记"
   - "java"
   - "spring"
-tags: []
+tags:
+  - "笔记"
+  - "java"
+  - "spring"
+  - "基础组件"
 showToc: true
 TocOpen: false
 ---
@@ -26,3 +30,4 @@ IoC Container的第二个好处是：**我们在创建实例的时候不需要�
 链接：https://www.zhihu.com/question/23277575/answer/169698662
 来源：知乎
 著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。
+

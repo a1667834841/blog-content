@@ -13,7 +13,11 @@ categories:
   - "基础知识"
   - "java网络编程"
   - "netty"
-tags: []
+tags:
+  - "知识库"
+  - "java网络编程"
+  - "netty"
+  - "Java"
 showToc: true
 TocOpen: false
 ---
@@ -35,3 +39,4 @@ linux 的一切操作都是对文件的操作，对文件的读写操作都会�
 - io复用模型
 - 信号驱动io模型
 - 异步io模型
+

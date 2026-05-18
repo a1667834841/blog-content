@@ -12,7 +12,10 @@ categories:
   - "知识库"
   - "基础知识"
   - "java8新特性"
-tags: []
+tags:
+  - "知识库"
+  - "java8新特性"
+  - "Java 8"
 showToc: true
 TocOpen: false
 ---
@@ -250,6 +253,7 @@ Comparator<Integer> com1 = (t1,t2) -> Integer.compare(t1,t2);
 
 等同于：
 > Function<Integer,Integer[]> fun=Integer[]::new;
+
 
 
 

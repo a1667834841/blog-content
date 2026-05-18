@@ -11,7 +11,9 @@ source:
 categories:
   - "工具书"
   - "操作手册"
-tags: []
+tags:
+  - "工具书"
+  - "yarn安装"
 showToc: true
 TocOpen: false
 ---
@@ -117,3 +119,4 @@ yarn info <packageName> 可以用来查看某个模块的最新版本信息
 yarn cache
 yarn cache list # 列出已缓存的每个包 yarn cache dir # 返回 全局缓存位置 yarn cache clean # 清除缓存
 ```
+

@@ -11,7 +11,9 @@ source:
 categories:
   - "工具书"
   - "操作手册"
-tags: []
+tags:
+  - "工具书"
+  - "Ngrok"
 showToc: true
 TocOpen: false
 ---
@@ -82,3 +84,4 @@ WantedBy=multi-user.target
 公网 frps
 
 /usr/local/src/frp_0.34.2_linux_amd64
+

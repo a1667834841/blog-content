@@ -12,7 +12,11 @@ categories:
   - "知识库"
   - "基础知识"
   - "jvm调优"
-tags: []
+tags:
+  - "知识库"
+  - "jvm调优"
+  - "Java"
+  - "JVM"
 showToc: true
 TocOpen: false
 ---
@@ -132,3 +136,4 @@ d) 上一次GC之后Heap的各域分配策略动态变化；
 - 《深入理解Java虚拟机3》
 - 马士兵jvm
 - https://segmentfault.com/a/1190000040742205 动图来源
+

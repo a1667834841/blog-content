@@ -12,7 +12,10 @@ categories:
   - "知识库"
   - "基础组件"
   - "elasticsearch"
-tags: []
+tags:
+  - "知识库"
+  - "基础组件"
+  - "elasticsearch"
 showToc: true
 TocOpen: false
 ---
@@ -137,3 +140,4 @@ TocOpen: false
 1. Elastic 认证介绍
 2. 考点梳理
 3. 集群的数据备份
+

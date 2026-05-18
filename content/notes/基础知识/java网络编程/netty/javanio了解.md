@@ -13,7 +13,11 @@ categories:
   - "基础知识"
   - "java网络编程"
   - "netty"
-tags: []
+tags:
+  - "知识库"
+  - "java网络编程"
+  - "netty"
+  - "Java"
 showToc: true
 TocOpen: false
 ---
@@ -56,5 +60,6 @@ I/O 与 NIO 最重要的区别是数据打包和传输的方式，**I/O 以流�
 作用：Selector会不断地轮询注册在其上的Channel，如果某个Channel上面发生读或者写事件，这个Channel就处于就绪状态，会被Selector轮询出来，然后通过SelectionKey可以获取就绪Channel的集合，进行后续的I/O操作。
 
 优化：一个多路复用器Selector可以同时轮询多个Channel，由于JDK使用了`epoll（）`代替传统的`select`实现，所以它并没有最大连接句柄1024/2048的限制。这也就意味着只需要一个线程负责Selector的轮询，就可以接入成千上万的客户端，这确实是个非常巨大的进步。
+
 
 

@@ -11,7 +11,9 @@ source:
 categories:
   - "工具书"
   - "操作手册"
-tags: []
+tags:
+  - "工具书"
+  - "sublime操作"
 showToc: true
 TocOpen: false
 ---
@@ -33,4 +35,5 @@ Ctrl + H
 注意: Sublime text3需要打开正则匹配才可以查找所有的行尾或者行首!!
 
 Sublime text2 请自己测试
+
 

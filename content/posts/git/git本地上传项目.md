@@ -11,7 +11,10 @@ source:
 categories:
   - "笔记"
   - "git"
-tags: []
+tags:
+  - "笔记"
+  - "git"
+  - "项目"
 showToc: true
 TocOpen: false
 ---
@@ -145,6 +148,7 @@ git push gitlab master:init
 
 ⑤ git push -u origin master
 ```
+
 
 
 

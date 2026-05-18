@@ -12,7 +12,10 @@ categories:
   - "知识库"
   - "基础组件"
   - "spring"
-tags: []
+tags:
+  - "知识库"
+  - "基础组件"
+  - "spring"
 showToc: true
 TocOpen: false
 ---
@@ -269,4 +272,5 @@ public class UserFactoryBean implements FactoryBean {
 ## 8. 延迟实例化spring bean
 ## 9. 销毁spring bean
 ## 10. 垃圾回收spring bean
+
 

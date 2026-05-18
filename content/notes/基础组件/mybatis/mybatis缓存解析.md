@@ -12,7 +12,12 @@ categories:
   - "笔记"
   - "java"
   - "mybatis"
-tags: []
+tags:
+  - "笔记"
+  - "java"
+  - "mybatis"
+  - "基础组件"
+  - "缓存"
 showToc: true
 TocOpen: false
 ---
@@ -564,3 +569,4 @@ public class TransactionalCacheManager {
 ### 总结
 
 MyBatis一级缓存是SqlSession级别的缓存，默认就是开启的，而且无法关闭；二级缓存需要在MyBatis主配置文件中通过设置cacheEnabled参数值来开启。
+

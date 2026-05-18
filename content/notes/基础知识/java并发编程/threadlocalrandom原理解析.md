@@ -12,7 +12,11 @@ categories:
   - "知识库"
   - "基础知识"
   - "java并发编程"
-tags: []
+tags:
+  - "知识库"
+  - "java并发编程"
+  - "Java"
+  - "并发"
 showToc: true
 TocOpen: false
 ---
@@ -167,4 +171,5 @@ r其实就是int类型，这里转成long我也不知道为什么，int是4个�
 参考资料
 - [java中左移、右移、无符号右移的区别](https://www.cnblogs.com/strongmore/p/15473837.html)
 - java并发编程之美 第三章Java并发包中ThreadLocal Random类原理剖析
+
 

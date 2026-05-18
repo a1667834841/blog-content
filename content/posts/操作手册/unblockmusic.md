@@ -11,7 +11,9 @@ source:
 categories:
   - "工具书"
   - "操作手册"
-tags: []
+tags:
+  - "工具书"
+  - "unblockmusic"
 showToc: true
 TocOpen: false
 ---
@@ -20,5 +22,6 @@ nohup node ***.js &
 ```
 
 nohup node  /usr/local/unblockmusic/UnblockNeteaseMusic/app.js -p 4567 -f 59.111.181.60 &
+
 
 

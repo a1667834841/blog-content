@@ -13,7 +13,11 @@ categories:
   - "基础组件"
   - "spring"
   - "md"
-tags: []
+tags:
+  - "知识库"
+  - "基础组件"
+  - "spring"
+  - "md"
 showToc: true
 TocOpen: false
 ---
@@ -42,3 +46,4 @@ TocOpen: false
 ### Lookup Method Injection（通过@LookUp注解注入）
 
 ### Arbitrary Method Replacement（xml配置replace method）
+

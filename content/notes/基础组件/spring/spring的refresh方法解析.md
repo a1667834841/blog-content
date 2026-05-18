@@ -11,7 +11,11 @@ source:
 categories:
   - "笔记"
   - "java"
-tags: []
+tags:
+  - "笔记"
+  - "java"
+  - "基础组件"
+  - "spring"
 showToc: true
 TocOpen: false
 ---
@@ -78,5 +82,6 @@ refresh方法会刷新spring的上下文
 		this.earlyApplicationEvents = new LinkedHashSet<>();
 	}
 ```
+
 
 
