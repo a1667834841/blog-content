@@ -190,8 +190,11 @@ function parseObject(lines, startIndex, indentation) {
 }
 
 export function parseFrontmatter(markdown) {
-  const normalized = markdown.replace(/^\uFEFF/u, "").replace(/\r\n/gu, "\n");
-  const match = normalized.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/u);
+  const normalized = markdown
+    .replace(/^\uFEFF/u, "")
+    .replace(/\r\n/gu, "\n")
+    .replace(/\r/gu, "\n");
+  const match = normalized.match(/^---[ \t]*\n([\s\S]*?)\n---[ \t]*\n?([\s\S]*)$/u);
 
   if (!match) {
     return { data: {}, body: normalized };
@@ -210,6 +213,7 @@ export function extractFirstHeading(body) {
 export function normalizeMarkdownBody(body) {
   return body
     .replace(/\r\n/gu, "\n")
+    .replace(/\r/gu, "\n")
     .replace(/^\[toc\]\n*/gimu, "")
     .replace(
       /\[!\[([^\]]*)\]\((?:[A-Za-z]:\\[^)]*)\)\]\((https?:\/\/[^)]+)\)/gu,

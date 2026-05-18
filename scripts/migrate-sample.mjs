@@ -30,6 +30,12 @@ const SECTION_ROOTS = {
 };
 
 const SAMPLE_ITEMS = [
+  { source: "docs/01.知识库/06.基础组件/08.elasticsearch/00.index.md", section: "notes" },
+  {
+    source:
+      "docs/01.知识库/13.极客时间/146.Redis核心技术与实战/39. Redis 6.0的新特性：多线程、客户端缓存与安全.md",
+    section: "notes",
+  },
   { source: "docs/01.知识库/01.index.md", section: "notes" },
   { source: "docs/01.知识库/03.linux/02.linux操作命令.md", section: "notes" },
   { source: "docs/01.知识库/11.疑难杂症/02.幂等性解决方案.md", section: "notes" },
@@ -61,18 +67,34 @@ function resolveSourceRoot(argv, env) {
   return path.resolve(configuredRoot);
 }
 
-function deriveTitle(frontmatter, body) {
+function derivePathFallbackTitle(item) {
+  const sourceStem = stripOrderingPrefix(path.basename(item.source, ".md"));
+
+  if (sourceStem && sourceStem.toLowerCase() !== "index") {
+    return sourceStem;
+  }
+
+  const parentDirectory = stripOrderingPrefix(path.basename(path.dirname(item.source)));
+
+  if (parentDirectory && parentDirectory.toLowerCase() !== "index") {
+    return parentDirectory;
+  }
+
+  return "";
+}
+
+function deriveTitle(item, frontmatter, body) {
   const heading = extractFirstHeading(body);
   const title = String(frontmatter.title || "").trim();
 
   if (!title || title.toLowerCase() === "index") {
-    return heading || "Untitled";
+    return heading || derivePathFallbackTitle(item) || "Untitled";
   }
 
   return title;
 }
 
-function buildTargetPath(item, body, frontmatter) {
+function buildTargetPath(item, title) {
   const sectionRoot = SECTION_ROOTS[item.section];
   const sourceDir = path.dirname(item.source);
   const relativeDir = path.relative(sectionRoot, sourceDir);
@@ -82,10 +104,7 @@ function buildTargetPath(item, body, frontmatter) {
       : slugifySegments(relativeDir.split(path.sep).filter(Boolean));
   const sourceStem = path.basename(item.source, ".md");
   const cleanedStem = stripOrderingPrefix(sourceStem);
-  const slugSource =
-    cleanedStem.toLowerCase() === "index"
-      ? deriveTitle(frontmatter, body)
-      : sourceStem;
+  const slugSource = cleanedStem.toLowerCase() === "index" ? title : sourceStem;
   const slug = slugifySegment(slugSource);
 
   return {
@@ -99,8 +118,8 @@ async function migrateItem(item, sourceRoot) {
   const sourceText = await fs.readFile(sourcePath, "utf8");
   const { data, body } = parseFrontmatter(sourceText);
   const cleanedBody = normalizeMarkdownBody(body);
-  const title = deriveTitle(data, cleanedBody);
-  const { slug, targetPath } = buildTargetPath(item, cleanedBody, data);
+  const title = deriveTitle(item, data, cleanedBody);
+  const { slug, targetPath } = buildTargetPath(item, title);
 
   const frontmatter = normalizeFrontmatter({
     ...data,

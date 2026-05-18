@@ -16,6 +16,15 @@
     "permalink",
     "article"
   ],
+  "forbiddenSampleTitles": [
+    "Untitled"
+  ],
+  "forbiddenSampleSlugs": [
+    "untitled"
+  ],
+  "forbiddenBodyCharacters": [
+    "\r"
+  ],
   "forbiddenBodyMarkers": [
     "DeepSeek-R1满血版",
     "思考完成",
@@ -42,9 +51,36 @@
         "permalink": "/tags/",
         "article": false
       }
+    },
+    {
+      "source": "docs/01.知识库/13.极客时间/146.Redis核心技术与实战/39. Redis 6.0的新特性：多线程、客户端缓存与安全.md",
+      "expect": {
+        "author": "蒋德钧",
+        "article": false
+      },
+      "rawIncludes": [
+        "\r"
+      ]
     }
   ],
   "samples": [
+    {
+      "source": "docs/01.知识库/06.基础组件/08.elasticsearch/00.index.md",
+      "section": "notes",
+      "targetPath": "content/notes/基础组件/elasticsearch/elasticsearch.md",
+      "slug": "elasticsearch",
+      "title": "elasticsearch",
+      "sourcePermalink": "/pages/e01437/",
+      "draft": false
+    },
+    {
+      "source": "docs/01.知识库/13.极客时间/146.Redis核心技术与实战/39. Redis 6.0的新特性：多线程、客户端缓存与安全.md",
+      "section": "notes",
+      "targetPath": "content/notes/极客时间/redis核心技术与实战/redis-6-0的新特性多线程-客户端缓存与安全.md",
+      "slug": "redis-6-0的新特性多线程-客户端缓存与安全",
+      "title": "Redis 6.0的新特性：多线程、客户端缓存与安全",
+      "draft": false
+    },
     {
       "source": "docs/01.知识库/01.index.md",
       "section": "notes",

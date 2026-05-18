@@ -44,7 +44,7 @@ function getValueAtPath(object, propertyPath) {
 async function verifySourceFixture(entry, sourceRoot) {
   const sourcePath = path.join(sourceRoot, entry.source);
   const markdown = await fs.readFile(sourcePath, "utf8");
-  const { data } = parseFrontmatter(markdown);
+  const { data, body } = parseFrontmatter(markdown);
   const failures = [];
 
   for (const [propertyPath, expectedValue] of Object.entries(entry.expect)) {
@@ -56,12 +56,46 @@ async function verifySourceFixture(entry, sourceRoot) {
     }
   }
 
+  for (const snippet of entry.bodyIncludes || []) {
+    if (!body.includes(snippet)) {
+      failures.push(`${entry.source}: body should include ${JSON.stringify(snippet)}`);
+    }
+  }
+
+  for (const snippet of entry.bodyExcludes || []) {
+    if (body.includes(snippet)) {
+      failures.push(`${entry.source}: body should not include ${JSON.stringify(snippet)}`);
+    }
+  }
+
+  for (const snippet of entry.rawIncludes || []) {
+    if (!markdown.includes(snippet)) {
+      failures.push(`${entry.source}: raw markdown should include ${JSON.stringify(snippet)}`);
+    }
+  }
+
+  for (const snippet of entry.rawExcludes || []) {
+    if (markdown.includes(snippet)) {
+      failures.push(`${entry.source}: raw markdown should not include ${JSON.stringify(snippet)}`);
+    }
+  }
+
   return failures;
 }
 
 async function verifyEntry(entry, contract) {
   const targetPath = path.join(REPO_ROOT, entry.targetPath);
-  const markdown = await fs.readFile(targetPath, "utf8");
+  let markdown = "";
+
+  try {
+    markdown = await fs.readFile(targetPath, "utf8");
+  } catch (error) {
+    if (error?.code === "ENOENT") {
+      return [`missing generated sample output ${JSON.stringify(entry.targetPath)}`];
+    }
+    throw error;
+  }
+
   const { data, body } = parseFrontmatter(markdown);
   const failures = [];
   const expectedPrefix = path.join("content", entry.section) + path.sep;
@@ -94,6 +128,18 @@ async function verifyEntry(entry, contract) {
     failures.push(`title expected ${JSON.stringify(entry.title)} got ${JSON.stringify(data.title)}`);
   }
 
+  for (const forbiddenTitle of contract.forbiddenSampleTitles || []) {
+    if (data.title === forbiddenTitle) {
+      failures.push(`title must not be ${JSON.stringify(forbiddenTitle)}`);
+    }
+  }
+
+  for (const forbiddenSlug of contract.forbiddenSampleSlugs || []) {
+    if (data.slug === forbiddenSlug) {
+      failures.push(`slug must not be ${JSON.stringify(forbiddenSlug)}`);
+    }
+  }
+
   if (!Array.isArray(data.categories)) {
     failures.push("categories must be an array");
   }
@@ -120,6 +166,24 @@ async function verifyEntry(entry, contract) {
   for (const marker of contract.forbiddenBodyMarkers || []) {
     if (body.includes(marker)) {
       failures.push(`forbidden body marker present: ${JSON.stringify(marker)}`);
+    }
+  }
+
+  for (const character of contract.forbiddenBodyCharacters || []) {
+    if (body.includes(character)) {
+      failures.push(`forbidden body character present: ${JSON.stringify(character)}`);
+    }
+  }
+
+  for (const snippet of entry.bodyIncludes || []) {
+    if (!body.includes(snippet)) {
+      failures.push(`body should include ${JSON.stringify(snippet)}`);
+    }
+  }
+
+  for (const snippet of entry.bodyExcludes || []) {
+    if (body.includes(snippet)) {
+      failures.push(`body should not include ${JSON.stringify(snippet)}`);
     }
   }
 
