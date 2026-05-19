@@ -9,7 +9,6 @@ description: ""
 source:
   permalink: "/pages/745fb4/"
 categories:
-  - "笔记"
 tags:
   - "spring"
 showToc: true

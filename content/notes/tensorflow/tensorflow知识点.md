@@ -9,10 +9,8 @@ description: ""
 source:
   permalink: "/pages/408b62/"
 categories:
-  - "笔记"
   - "tensorFlow"
 tags:
-  - "笔记"
   - "tensorFlow"
 showToc: true
 TocOpen: false

@@ -9,11 +9,9 @@ description: ""
 source:
   permalink: "/pages/7321ff/"
 categories:
-  - "笔记"
   - "java"
   - "maven"
 tags:
-  - "笔记"
   - "java"
   - "maven"
 showToc: true

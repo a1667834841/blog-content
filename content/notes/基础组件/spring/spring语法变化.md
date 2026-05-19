@@ -9,7 +9,6 @@ description: ""
 source:
   permalink: "/pages/bb4136/"
 categories:
-  - "笔记"
 tags:
   - "spring"
 showToc: true

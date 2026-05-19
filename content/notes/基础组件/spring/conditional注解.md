@@ -9,7 +9,6 @@ description: ""
 source:
   permalink: "/pages/2d0334/"
 categories:
-  - "笔记"
 tags:
   - "java"
 showToc: true

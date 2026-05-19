@@ -9,11 +9,9 @@ description: ""
 source:
   permalink: "/pages/664365/"
 categories:
-  - "知识库"
   - "基础组件"
   - "spring"
 tags:
-  - "知识库"
   - "基础组件"
   - "spring"
 showToc: true

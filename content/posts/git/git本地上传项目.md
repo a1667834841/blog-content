@@ -9,10 +9,8 @@ description: ""
 source:
   permalink: "/pages/77be14/"
 categories:
-  - "笔记"
   - "git"
 tags:
-  - "笔记"
   - "git"
   - "项目"
 showToc: true

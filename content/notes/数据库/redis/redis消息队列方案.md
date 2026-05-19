@@ -9,11 +9,9 @@ description: ""
 source:
   permalink: "/pages/67b6b7/"
 categories:
-  - "知识库"
   - "数据库"
   - "redis"
 tags:
-  - "知识库"
   - "数据库"
   - "redis"
   - "消息队列"

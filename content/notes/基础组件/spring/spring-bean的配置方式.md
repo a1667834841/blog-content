@@ -9,10 +9,8 @@ description: ""
 source:
   permalink: "/pages/e9133b/"
 categories:
-  - "笔记"
   - "java"
 tags:
-  - "笔记"
   - "java"
   - "基础组件"
   - "spring"

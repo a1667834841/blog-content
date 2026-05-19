@@ -9,11 +9,9 @@ description: ""
 source:
   permalink: "/pages/401755/"
 categories:
-  - "知识库"
   - "基础知识"
   - "javaAgent"
 tags:
-  - "知识库"
   - "javaAgent"
 showToc: true
 TocOpen: false

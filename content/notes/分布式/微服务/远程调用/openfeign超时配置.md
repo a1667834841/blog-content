@@ -9,12 +9,11 @@ description: ""
 source:
   permalink: "/pages/5c077d/"
 categories:
-  - "笔记"
   - "java"
   - "springCloud"
   - "远程调用"
 tags:
-  - "笔记"
+  - "openFeign"
   - "java"
   - "springCloud"
   - "远程调用"
@@ -181,4 +180,3 @@ client(有可能是httpClient和okHttp)开始执行远程调用
 
 
 **结论：如果配置了feign配置，优先使用feign的配置，反之则使用 ribbon配置（ribbon默认超时时间为1s）**
-

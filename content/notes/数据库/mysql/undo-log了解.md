@@ -9,11 +9,9 @@ description: ""
 source:
   permalink: "/pages/57d6fa/"
 categories:
-  - "知识库"
   - "数据库"
   - "mysql"
 tags:
-  - "知识库"
   - "数据库"
   - "mysql"
 showToc: true

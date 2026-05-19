@@ -9,9 +9,9 @@ description: ""
 source:
   permalink: "/pages/b25bcf/"
 categories:
-  - "笔记"
-tags:
   - "linux"
+tags:
+  - "linux操作命令"
 showToc: true
 TocOpen: false
 ---

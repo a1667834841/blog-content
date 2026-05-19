@@ -9,7 +9,6 @@ description: ""
 source:
   permalink: "/pages/34383b/"
 categories:
-  - "笔记"
 tags:
   - "git"
 showToc: true

@@ -9,11 +9,9 @@ description: ""
 source:
   permalink: "/pages/88540a/"
 categories:
-  - "笔记"
   - "java"
   - "spring"
 tags:
-  - "笔记"
   - "java"
   - "spring"
   - "基础组件"

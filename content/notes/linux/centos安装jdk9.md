@@ -9,11 +9,9 @@ description: ""
 source:
   permalink: "/pages/7195c5/"
 categories:
-  - "笔记"
   - "linux"
 tags:
-  - "笔记"
-  - "linux"
+  - "centos"
 showToc: true
 TocOpen: false
 ---

@@ -9,11 +9,9 @@ description: ""
 source:
   permalink: "/pages/a9f94b/"
 categories:
-  - "笔记"
   - "java"
   - "jvm"
 tags:
-  - "笔记"
   - "java"
   - "jvm"
   - "jvm调优"

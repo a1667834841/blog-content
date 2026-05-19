@@ -9,12 +9,10 @@ description: ""
 source:
   permalink: "/pages/e521a9/"
 categories:
-  - "笔记"
   - "java"
-  - "多线程"
+  - "并发编程"
 tags:
-  - "笔记"
-  - "java"
+  - "jmm"
   - "多线程"
   - "java并发编程"
   - "并发"

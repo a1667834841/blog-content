@@ -9,11 +9,9 @@ description: ""
 source:
   permalink: "/pages/9e81f3/"
 categories:
-  - "知识库"
   - "数据库"
   - "redis"
 tags:
-  - "知识库"
   - "数据库"
   - "redis"
 showToc: true

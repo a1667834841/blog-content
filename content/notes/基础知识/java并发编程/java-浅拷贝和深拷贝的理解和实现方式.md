@@ -9,9 +9,10 @@ description: ""
 source:
   permalink: "/pages/543162/"
 categories:
-  - "笔记"
-tags:
   - "java"
+  - "并发编程"
+tags:
+  - "浅拷贝和深拷贝"
 showToc: true
 TocOpen: false
 ---

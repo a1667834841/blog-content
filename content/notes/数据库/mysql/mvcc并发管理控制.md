@@ -9,11 +9,9 @@ description: ""
 source:
   permalink: "/pages/98c577/"
 categories:
-  - "知识库"
   - "数据库"
   - "mysql"
 tags:
-  - "知识库"
   - "数据库"
   - "mysql"
   - "并发"

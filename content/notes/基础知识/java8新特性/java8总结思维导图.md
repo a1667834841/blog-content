@@ -9,11 +9,9 @@ description: ""
 source:
   permalink: "/pages/047e5e/"
 categories:
-  - "知识库"
   - "基础知识"
   - "java8新特性"
 tags:
-  - "知识库"
   - "java8新特性"
   - "Java 8"
 showToc: true

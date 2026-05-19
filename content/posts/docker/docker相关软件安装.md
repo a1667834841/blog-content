@@ -9,7 +9,6 @@ description: ""
 source:
   permalink: "/pages/401855/"
 categories:
-  - "笔记"
 tags:
   - "docker"
 showToc: true

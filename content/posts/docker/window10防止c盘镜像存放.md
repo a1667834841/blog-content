@@ -9,10 +9,8 @@ description: ""
 source:
   permalink: "/pages/e2ace5/"
 categories:
-  - "笔记"
   - "docker"
 tags:
-  - "笔记"
   - "docker"
 showToc: true
 TocOpen: false

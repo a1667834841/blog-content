@@ -9,7 +9,6 @@ description: ""
 source:
   permalink: "/pages/de20ba/"
 categories:
-  - "笔记"
 tags:
   - "java"
 showToc: true

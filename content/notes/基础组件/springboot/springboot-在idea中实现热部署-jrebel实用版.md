@@ -9,7 +9,6 @@ description: ""
 source:
   permalink: "/pages/b0c93f/"
 categories:
-  - "笔记"
 tags:
   - "idea"
 showToc: true

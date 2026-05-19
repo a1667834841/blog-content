@@ -9,11 +9,9 @@ description: ""
 source:
   permalink: "/pages/1d3a38/"
 categories:
-  - "笔记"
   - "java"
   - "tomcat如何工作"
 tags:
-  - "笔记"
   - "java"
   - "tomcat如何工作"
   - "基础组件"

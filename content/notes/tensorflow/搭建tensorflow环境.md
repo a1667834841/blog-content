@@ -9,11 +9,9 @@ description: ""
 source:
   permalink: "/pages/1e3bc3/"
 categories:
-  - "笔记"
   - "tensorFlow"
 tags:
-  - "笔记"
-  - "tensorFlow"
+  - "tensorFlow环境"
 showToc: true
 TocOpen: false
 ---

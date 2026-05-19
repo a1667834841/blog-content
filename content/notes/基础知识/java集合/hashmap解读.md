@@ -9,11 +9,9 @@ description: ""
 source:
   permalink: "/pages/620a80/"
 categories:
-  - "知识库"
   - "基础知识"
   - "java集合"
 tags:
-  - "知识库"
   - "java集合"
   - "Java"
 showToc: true

@@ -9,7 +9,7 @@ description: ""
 source:
   permalink: "/pages/dc5f8e/"
 categories:
-  - "笔记"
+  - "npm"
 tags:
   - "npm"
 showToc: true

@@ -9,11 +9,9 @@ description: ""
 source:
   permalink: "/pages/1c9424/"
 categories:
-  - "知识库"
   - "基础知识"
   - "jvm调优"
 tags:
-  - "知识库"
   - "jvm调优"
   - "Java"
   - "JVM"

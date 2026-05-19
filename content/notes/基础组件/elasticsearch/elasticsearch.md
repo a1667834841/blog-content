@@ -9,11 +9,9 @@ description: ""
 source:
   permalink: "/pages/e01437/"
 categories:
-  - "知识库"
   - "基础组件"
   - "elasticsearch"
 tags:
-  - "知识库"
   - "基础组件"
   - "elasticsearch"
 showToc: true

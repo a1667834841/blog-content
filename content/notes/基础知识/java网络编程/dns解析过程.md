@@ -9,12 +9,10 @@ description: ""
 source:
   permalink: "/pages/f2376d/"
 categories:
-  - "笔记"
   - "网络"
   - "bio,nio,aio笔记"
   - "网络协议解析"
 tags:
-  - "笔记"
   - "网络"
   - "bio,nio,aio笔记"
   - "网络协议解析"

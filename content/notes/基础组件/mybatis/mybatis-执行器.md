@@ -9,11 +9,9 @@ description: ""
 source:
   permalink: "/pages/db22c7/"
 categories:
-  - "笔记"
   - "java"
   - "mybatis"
 tags:
-  - "笔记"
   - "java"
   - "mybatis"
   - "基础组件"

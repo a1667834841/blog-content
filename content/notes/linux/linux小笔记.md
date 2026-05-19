@@ -9,11 +9,9 @@ description: ""
 source:
   permalink: "/pages/0382d4/"
 categories:
-  - "笔记"
   - "linux"
 tags:
-  - "笔记"
-  - "linux"
+  - "linux操作"
 showToc: true
 TocOpen: false
 ---

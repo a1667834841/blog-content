@@ -9,10 +9,8 @@ description: ""
 source:
   permalink: "/pages/551062/"
 categories:
-  - "笔记"
   - "中间件"
 tags:
-  - "笔记"
   - "中间件"
   - "基础组件"
   - "消息队列"

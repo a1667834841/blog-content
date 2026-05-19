@@ -9,7 +9,6 @@ description: ""
 source:
   permalink: "/pages/e23d09/"
 categories:
-  - "笔记"
 tags:
   - "docker"
 showToc: true

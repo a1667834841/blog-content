@@ -9,11 +9,9 @@ description: ""
 source:
   permalink: "/pages/5917b5/"
 categories:
-  - "笔记"
   - "java"
   - "jvm"
 tags:
-  - "笔记"
   - "java"
   - "jvm"
   - "jvm调优"

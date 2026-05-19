@@ -9,11 +9,9 @@ description: ""
 source:
   permalink: "/pages/3fefb0/"
 categories:
-  - "知识库"
-  - "基础知识"
-  - "java并发编程"
+  - "java"
+  - "并发编程"
 tags:
-  - "知识库"
   - "java并发编程"
   - "Java"
   - "并发"

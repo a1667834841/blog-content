@@ -9,9 +9,10 @@ description: ""
 source:
   permalink: "/pages/401bb7/"
 categories:
-  - "笔记"
-tags:
   - "java"
+  - "并发编程"
+tags:
+  - "Excutors"
 showToc: true
 TocOpen: false
 ---

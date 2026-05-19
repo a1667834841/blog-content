@@ -9,11 +9,9 @@ description: ""
 source:
   permalink: "/pages/76b7d5/"
 categories:
-  - "知识库"
   - "基础组件"
   - "spring"
 tags:
-  - "知识库"
   - "基础组件"
   - "spring"
   - "缓存"

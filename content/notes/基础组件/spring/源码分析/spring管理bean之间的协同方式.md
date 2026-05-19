@@ -9,12 +9,10 @@ description: ""
 source:
   permalink: "/pages/396b8c/"
 categories:
-  - "知识库"
   - "基础组件"
   - "spring"
   - "md"
 tags:
-  - "知识库"
   - "基础组件"
   - "spring"
   - "md"
